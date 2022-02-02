@@ -1,1 +1,1 @@
-![Screenshots of the SCRUM Board](https://imgur.com/a/pdse4gp)
+![Screenshots of the SCRUM Boards] (https://imgur.com/a/pdse4gp)
