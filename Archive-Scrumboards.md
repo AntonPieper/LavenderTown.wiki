@@ -1,0 +1,1 @@
+![Screenshots of the SCRUM Board](https://imgur.com/a/pdse4gp)
